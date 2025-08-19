@@ -1,0 +1,2001 @@
+depth,time,skin_type,age,skin_reaction,bloodstream_mixing
+6.99,3,dry,43,redness,Yes
+2.04,2,dry,26,irritation,No
+6.24,3,dry,35,redness,Yes
+4.7,4,dry,63,redness,Yes
+3.87,4,oily,24,no reaction,Yes
+5.26,3,oily,68,mild irritation,Yes
+6.7,5,dry,74,redness,Yes
+4.8,5,dry,56,redness,Yes
+0.83,3,oily,71,mild irritation,No
+3.24,3,oily,35,mild irritation,No
+4.75,4,dry,27,irritation,Yes
+1.93,4,oily,60,mild irritation,No
+3.5,5,dry,40,redness,Yes
+1.24,2,dry,18,irritation,No
+7.61,3,oily,22,no reaction,Yes
+3.53,5,dry,38,redness,Yes
+3.53,4,oily,68,mild irritation,No
+6.47,3,dry,52,redness,Yes
+4.49,4,dry,23,irritation,Yes
+5.81,5,oily,68,mild irritation,Yes
+2.72,5,dry,59,redness,Yes
+6.11,2,oily,34,mild irritation,Yes
+7.2,3,oily,47,mild irritation,Yes
+3.56,5,dry,39,redness,Yes
+5.62,2,oily,77,mild irritation,Yes
+3.61,3,oily,35,mild irritation,No
+4.14,2,oily,48,mild irritation,Yes
+2.23,5,dry,64,redness,Yes
+5.36,3,oily,61,mild irritation,Yes
+2.64,5,oily,57,mild irritation,No
+0.98,5,oily,64,mild irritation,No
+3.7,4,dry,26,irritation,Yes
+1.36,2,oily,62,mild irritation,No
+4.14,4,dry,55,redness,Yes
+2.99,2,oily,36,mild irritation,No
+1.39,2,dry,66,redness,No
+3.69,2,oily,40,mild irritation,No
+4.95,4,dry,64,redness,Yes
+4.67,5,dry,76,redness,Yes
+0.83,4,dry,65,redness,No
+6.57,4,oily,39,mild irritation,Yes
+5.66,5,dry,48,redness,Yes
+3.99,4,oily,49,mild irritation,No
+5.03,3,dry,54,redness,Yes
+3.25,5,oily,63,mild irritation,No
+1.85,4,dry,42,redness,No
+6.9,2,oily,43,mild irritation,Yes
+5.63,2,dry,54,redness,Yes
+3.76,4,dry,69,redness,Yes
+1.82,2,oily,74,mild irritation,No
+1.55,2,dry,70,redness,No
+1.2,4,oily,67,mild irritation,No
+5.98,2,oily,31,mild irritation,Yes
+3.54,5,dry,63,redness,Yes
+3.73,2,dry,73,redness,Yes
+7.14,4,oily,47,mild irritation,Yes
+4,2,oily,55,mild irritation,Yes
+1.41,5,dry,35,redness,No
+6.53,5,dry,67,redness,Yes
+5.37,5,oily,25,no reaction,Yes
+5.11,4,oily,33,mild irritation,Yes
+3.25,4,dry,39,redness,Yes
+6.15,4,oily,38,mild irritation,Yes
+2.88,3,oily,67,mild irritation,No
+1.11,4,oily,18,no reaction,No
+2.47,2,oily,43,mild irritation,No
+7.2,3,dry,21,irritation,Yes
+1.03,3,oily,68,mild irritation,No
+6.3,5,dry,23,irritation,Yes
+0.56,2,dry,30,redness,No
+3.88,2,dry,74,redness,Yes
+3.74,3,oily,30,mild irritation,No
+5.84,2,oily,22,no reaction,Yes
+5.41,4,oily,65,mild irritation,Yes
+6.91,2,dry,55,redness,Yes
+3.72,4,dry,60,redness,Yes
+6.57,4,oily,39,mild irritation,Yes
+3.15,5,dry,37,redness,Yes
+7.78,5,oily,79,mild irritation,Yes
+6.83,3,oily,68,mild irritation,Yes
+4.64,4,dry,22,irritation,Yes
+2.54,4,dry,64,redness,Yes
+7.4,2,dry,66,redness,Yes
+5.54,4,dry,25,irritation,Yes
+6.61,4,dry,61,redness,Yes
+6.55,2,dry,49,redness,Yes
+0.62,4,oily,78,mild irritation,No
+5.68,3,dry,51,redness,Yes
+4.44,5,oily,36,mild irritation,Yes
+3.49,3,dry,77,redness,Yes
+3.5,5,oily,57,mild irritation,No
+0.71,3,oily,54,mild irritation,No
+1.67,5,dry,21,irritation,No
+3,5,dry,46,redness,Yes
+7.26,3,dry,72,redness,Yes
+1.29,3,oily,38,mild irritation,No
+1.41,4,oily,19,no reaction,No
+5.06,3,oily,25,no reaction,Yes
+1.37,4,dry,32,redness,No
+1.44,3,oily,24,no reaction,No
+2.39,3,oily,71,mild irritation,No
+3.78,3,dry,75,redness,Yes
+2.08,4,dry,70,redness,Yes
+4.76,5,dry,23,irritation,Yes
+7.69,5,oily,53,mild irritation,Yes
+3.38,2,oily,37,mild irritation,No
+4.46,5,dry,51,redness,Yes
+2.46,3,oily,64,mild irritation,No
+7.94,2,dry,57,redness,Yes
+5.45,3,oily,20,no reaction,Yes
+6.43,5,dry,24,irritation,Yes
+7.81,2,dry,51,redness,Yes
+4.3,4,oily,53,mild irritation,Yes
+5.8,5,dry,61,redness,Yes
+4.34,5,oily,46,mild irritation,Yes
+5.71,5,oily,29,no reaction,Yes
+4.48,5,oily,41,mild irritation,Yes
+4.06,4,oily,44,mild irritation,Yes
+7.52,5,dry,23,irritation,Yes
+4.73,4,oily,32,mild irritation,Yes
+2.99,5,dry,56,redness,Yes
+1.68,3,dry,22,irritation,No
+1.62,2,oily,22,no reaction,No
+2.23,2,dry,46,redness,Yes
+5.37,2,oily,55,mild irritation,Yes
+7.72,4,dry,39,redness,Yes
+3.5,5,dry,75,redness,Yes
+5.98,5,dry,54,redness,Yes
+2.19,4,dry,38,redness,Yes
+7.33,3,dry,41,redness,Yes
+4.52,5,dry,42,redness,Yes
+5.3,2,oily,74,mild irritation,Yes
+3.62,4,dry,77,redness,Yes
+6.95,5,dry,75,redness,Yes
+3.52,4,oily,46,mild irritation,No
+6.26,2,dry,46,redness,Yes
+3.92,5,oily,48,mild irritation,No
+6.14,4,dry,50,redness,Yes
+2.34,4,dry,74,redness,Yes
+5.9,4,dry,74,redness,Yes
+1.49,3,oily,38,mild irritation,No
+5.1,2,oily,79,mild irritation,Yes
+6.12,5,oily,78,mild irritation,Yes
+0.77,3,dry,54,redness,No
+6.06,4,oily,22,no reaction,Yes
+3.65,2,dry,72,redness,Yes
+6.26,4,oily,29,no reaction,Yes
+2.77,5,oily,27,no reaction,No
+3.22,4,dry,44,redness,Yes
+3.57,5,dry,28,irritation,Yes
+4.46,5,oily,74,mild irritation,Yes
+1.09,5,oily,55,mild irritation,No
+3.82,5,oily,68,mild irritation,No
+2.07,4,oily,67,mild irritation,No
+1.18,3,dry,75,redness,No
+4.65,3,oily,46,mild irritation,Yes
+7.16,3,oily,56,mild irritation,Yes
+5.18,2,oily,52,mild irritation,Yes
+3.36,3,oily,67,mild irritation,No
+0.87,2,dry,35,redness,No
+1.13,3,dry,44,redness,No
+2.9,2,dry,25,irritation,No
+1.37,5,dry,30,redness,No
+6.47,4,dry,61,redness,Yes
+1.1,3,dry,35,redness,No
+5.78,2,dry,73,redness,Yes
+7.71,4,oily,51,mild irritation,Yes
+7.09,3,oily,63,mild irritation,Yes
+4.36,4,dry,49,redness,Yes
+6.36,4,oily,67,mild irritation,Yes
+2.49,5,dry,55,redness,Yes
+5.49,2,dry,42,redness,Yes
+6.97,2,oily,77,mild irritation,Yes
+1.72,5,oily,37,mild irritation,No
+4.75,4,dry,31,redness,Yes
+7.7,5,dry,32,redness,Yes
+1.86,3,oily,21,no reaction,No
+4.13,3,oily,72,mild irritation,Yes
+4.75,4,oily,41,mild irritation,Yes
+7.54,4,dry,68,redness,Yes
+3.28,2,dry,77,redness,Yes
+5.23,5,oily,54,mild irritation,Yes
+6.58,3,oily,49,mild irritation,Yes
+7.25,5,oily,30,mild irritation,Yes
+2.53,2,oily,72,mild irritation,No
+1.97,5,dry,22,irritation,No
+7.86,2,dry,31,redness,Yes
+7.74,3,dry,62,redness,Yes
+3.25,2,dry,47,redness,Yes
+7.39,5,dry,39,redness,Yes
+1.9,5,dry,44,redness,No
+5.86,3,oily,46,mild irritation,Yes
+7.82,5,dry,48,redness,Yes
+6.08,5,dry,68,redness,Yes
+2.2,3,oily,29,no reaction,No
+1.66,4,oily,43,mild irritation,No
+1.42,2,oily,60,mild irritation,No
+1.25,4,oily,21,no reaction,No
+7.31,4,oily,19,no reaction,Yes
+4.13,5,dry,48,redness,Yes
+4.4,2,oily,20,no reaction,Yes
+1.29,4,oily,47,mild irritation,No
+1.17,2,oily,19,no reaction,No
+3.96,2,dry,75,redness,Yes
+2.64,2,oily,60,mild irritation,No
+5.48,5,oily,37,mild irritation,Yes
+4.56,3,dry,70,redness,Yes
+5.34,3,oily,77,mild irritation,Yes
+7.79,5,dry,25,irritation,Yes
+7.66,4,oily,46,mild irritation,Yes
+4.5,4,dry,37,redness,Yes
+3.65,3,oily,29,no reaction,Yes
+4.2,5,dry,28,irritation,Yes
+7.91,3,dry,72,redness,Yes
+1.16,2,oily,49,mild irritation,No
+3.22,4,dry,79,redness,Yes
+1.17,2,oily,32,mild irritation,No
+3,3,dry,36,redness,Yes
+4.51,3,dry,26,irritation,Yes
+4.53,2,dry,62,redness,Yes
+0.88,4,dry,64,redness,No
+4.14,4,oily,42,mild irritation,Yes
+4.2,3,dry,68,redness,Yes
+7.43,2,dry,36,redness,Yes
+3.09,3,oily,56,mild irritation,No
+2.27,5,dry,60,redness,Yes
+5.93,5,dry,33,redness,Yes
+4.83,5,dry,50,redness,Yes
+1.96,3,oily,38,mild irritation,No
+5.19,3,dry,24,irritation,Yes
+5.02,5,oily,47,mild irritation,Yes
+3.85,2,oily,39,mild irritation,No
+7.98,3,oily,31,mild irritation,Yes
+1.37,4,oily,35,mild irritation,No
+4.32,2,oily,24,no reaction,Yes
+1.96,4,oily,57,mild irritation,No
+3.22,4,dry,31,redness,Yes
+2.69,2,dry,50,redness,Yes
+7.76,2,oily,30,mild irritation,Yes
+2.21,4,dry,71,redness,Yes
+7.23,2,oily,40,mild irritation,Yes
+1.54,5,dry,41,redness,No
+5.02,3,dry,69,redness,Yes
+3.88,2,oily,22,no reaction,Yes
+0.89,3,dry,37,redness,No
+7.4,3,dry,37,redness,Yes
+7.23,5,oily,77,mild irritation,Yes
+2.06,4,dry,79,redness,Yes
+1.15,2,dry,30,redness,No
+3.07,3,oily,21,no reaction,Yes
+6.75,2,oily,62,mild irritation,Yes
+6.5,5,oily,75,mild irritation,Yes
+7.54,2,dry,55,redness,Yes
+1.15,5,dry,62,redness,No
+6.96,3,oily,47,mild irritation,Yes
+7.17,4,dry,31,redness,Yes
+7.35,5,dry,48,redness,Yes
+4.07,4,oily,37,mild irritation,Yes
+7.15,5,dry,71,redness,Yes
+5.96,4,dry,49,redness,Yes
+2.91,5,dry,31,redness,Yes
+1.86,2,dry,43,redness,No
+4.95,4,dry,64,redness,Yes
+5.34,2,oily,68,mild irritation,Yes
+2.57,3,oily,24,no reaction,No
+4.53,3,dry,63,redness,Yes
+4.12,3,oily,47,mild irritation,Yes
+7.49,3,oily,59,mild irritation,Yes
+4.07,4,oily,22,no reaction,Yes
+4.24,4,oily,49,mild irritation,Yes
+1.21,5,oily,22,no reaction,No
+6.94,3,oily,42,mild irritation,Yes
+7.51,5,oily,70,mild irritation,Yes
+6.89,4,oily,35,mild irritation,Yes
+3.61,2,oily,42,mild irritation,No
+6.67,2,oily,24,no reaction,Yes
+5.79,5,dry,66,redness,Yes
+3.94,3,oily,32,mild irritation,No
+6.79,4,dry,69,redness,Yes
+0.55,4,dry,29,irritation,No
+6.26,3,dry,58,redness,Yes
+5.29,4,dry,58,redness,Yes
+4.49,4,dry,46,redness,Yes
+2.03,2,dry,44,redness,Yes
+1.48,5,dry,33,redness,No
+1.68,4,dry,38,redness,No
+1.66,2,dry,19,irritation,No
+5.53,5,oily,74,mild irritation,Yes
+1.42,2,oily,74,mild irritation,No
+6.76,4,oily,39,mild irritation,Yes
+4.26,5,dry,47,redness,Yes
+3.7,3,dry,40,redness,Yes
+5.82,3,oily,52,mild irritation,Yes
+4.67,5,oily,51,mild irritation,Yes
+2.2,4,oily,69,mild irritation,No
+2.18,4,oily,29,no reaction,No
+6.89,5,dry,29,irritation,Yes
+3.76,2,dry,69,redness,Yes
+7,4,oily,43,mild irritation,Yes
+3.08,3,oily,70,mild irritation,No
+5.12,4,dry,43,redness,Yes
+0.67,2,oily,74,mild irritation,No
+7.02,2,oily,46,mild irritation,Yes
+3.34,4,dry,68,redness,Yes
+3.43,3,oily,76,mild irritation,No
+0.64,3,dry,60,redness,No
+5.55,4,dry,36,redness,Yes
+4.24,3,oily,76,mild irritation,Yes
+4.75,3,oily,79,mild irritation,Yes
+4.49,2,oily,27,no reaction,Yes
+1.47,5,dry,49,redness,No
+5.48,2,dry,47,redness,Yes
+7.2,5,dry,77,redness,Yes
+4.71,4,dry,51,redness,Yes
+6.95,4,dry,53,redness,Yes
+4.13,5,dry,75,redness,Yes
+4.03,4,oily,68,mild irritation,Yes
+3.79,4,oily,37,mild irritation,No
+7.86,5,dry,24,irritation,Yes
+1.31,2,oily,21,no reaction,No
+6.43,3,oily,63,mild irritation,Yes
+1.94,2,oily,41,mild irritation,No
+2.91,5,dry,68,redness,Yes
+1.86,4,oily,57,mild irritation,No
+1.51,4,oily,45,mild irritation,No
+4.77,3,oily,40,mild irritation,Yes
+3.59,4,oily,79,mild irritation,No
+6.56,3,oily,59,mild irritation,Yes
+7.19,3,dry,47,redness,Yes
+5.37,5,oily,41,mild irritation,Yes
+3.67,3,dry,76,redness,Yes
+4.45,3,dry,32,redness,Yes
+4.31,2,dry,59,redness,Yes
+0.85,4,dry,23,irritation,No
+5.31,5,oily,32,mild irritation,Yes
+5.55,5,dry,32,redness,Yes
+0.83,3,dry,61,redness,No
+3.64,3,dry,41,redness,Yes
+6.85,5,oily,26,no reaction,Yes
+5.12,4,oily,48,mild irritation,Yes
+0.98,2,dry,23,irritation,No
+2.78,2,oily,24,no reaction,No
+2.93,4,oily,39,mild irritation,No
+7.77,5,dry,65,redness,Yes
+7.55,5,dry,24,irritation,Yes
+5.4,5,dry,51,redness,Yes
+0.92,5,dry,72,redness,No
+3.82,2,dry,28,irritation,Yes
+5.75,5,oily,23,no reaction,Yes
+2.55,3,dry,24,irritation,No
+6.29,5,oily,48,mild irritation,Yes
+2.27,2,oily,64,mild irritation,No
+6.96,4,oily,77,mild irritation,Yes
+1.56,2,oily,37,mild irritation,No
+7.06,5,oily,77,mild irritation,Yes
+2.03,5,dry,79,redness,Yes
+4.96,5,oily,33,mild irritation,Yes
+5.76,2,dry,21,irritation,Yes
+3.19,4,oily,52,mild irritation,No
+7.43,2,dry,74,redness,Yes
+7.24,4,oily,70,mild irritation,Yes
+3.18,2,oily,60,mild irritation,No
+2.7,5,dry,35,redness,Yes
+5.31,5,dry,68,redness,Yes
+5.5,5,oily,33,mild irritation,Yes
+4.96,5,dry,41,redness,Yes
+7.48,3,oily,37,mild irritation,Yes
+4.43,5,dry,62,redness,Yes
+5.92,2,dry,41,redness,Yes
+0.74,4,oily,36,mild irritation,No
+7.74,2,oily,56,mild irritation,Yes
+1.58,3,dry,74,redness,No
+6.62,2,oily,43,mild irritation,Yes
+2.52,3,dry,19,irritation,No
+0.75,5,oily,69,mild irritation,No
+4.09,5,oily,62,mild irritation,Yes
+1.37,2,oily,25,no reaction,No
+5.85,4,oily,32,mild irritation,Yes
+1.82,3,oily,25,no reaction,No
+1.43,4,dry,40,redness,No
+4.24,3,oily,61,mild irritation,Yes
+2.49,5,oily,24,no reaction,No
+4.94,5,dry,42,redness,Yes
+5.53,2,dry,73,redness,Yes
+7.99,4,oily,46,mild irritation,Yes
+5.7,3,dry,28,irritation,Yes
+6.9,2,oily,67,mild irritation,Yes
+1.13,2,oily,48,mild irritation,No
+2.34,5,dry,22,irritation,No
+2.85,5,oily,78,mild irritation,No
+3.89,5,dry,59,redness,Yes
+4.99,4,oily,72,mild irritation,Yes
+5.09,4,oily,56,mild irritation,Yes
+6.46,5,dry,68,redness,Yes
+3.47,3,dry,65,redness,Yes
+4.91,3,oily,30,mild irritation,Yes
+0.61,3,oily,53,mild irritation,No
+2.31,3,dry,29,irritation,No
+7.74,5,oily,45,mild irritation,Yes
+4.12,3,dry,69,redness,Yes
+6.86,3,dry,55,redness,Yes
+1.88,4,dry,72,redness,No
+7.83,4,dry,37,redness,Yes
+1.93,3,oily,65,mild irritation,No
+1,2,oily,64,mild irritation,No
+4.83,5,oily,60,mild irritation,Yes
+4.68,3,oily,76,mild irritation,Yes
+1.46,2,oily,37,mild irritation,No
+2.58,4,dry,45,redness,Yes
+4.94,5,oily,28,no reaction,Yes
+4.73,3,oily,66,mild irritation,Yes
+5.25,3,oily,45,mild irritation,Yes
+3.16,4,oily,51,mild irritation,No
+3.99,4,dry,30,redness,Yes
+3.01,4,dry,64,redness,Yes
+4.82,2,dry,37,redness,Yes
+6.01,5,dry,57,redness,Yes
+5.33,4,dry,76,redness,Yes
+7.86,3,dry,33,redness,Yes
+2.33,5,oily,29,no reaction,No
+6.9,4,oily,34,mild irritation,Yes
+6.38,4,dry,31,redness,Yes
+6.3,3,oily,36,mild irritation,Yes
+5.94,5,oily,45,mild irritation,Yes
+0.83,3,oily,33,mild irritation,No
+6.52,5,oily,78,mild irritation,Yes
+2.48,5,dry,40,redness,Yes
+7.84,5,oily,58,mild irritation,Yes
+3.37,3,dry,39,redness,Yes
+7.92,5,dry,39,redness,Yes
+3.44,2,dry,56,redness,Yes
+6.85,5,dry,52,redness,Yes
+7.98,3,dry,66,redness,Yes
+1.28,4,dry,55,redness,No
+2.67,4,dry,22,irritation,No
+6.13,5,oily,68,mild irritation,Yes
+1.48,5,oily,50,mild irritation,No
+1.82,3,oily,35,mild irritation,No
+2.7,3,dry,62,redness,Yes
+1.63,4,oily,70,mild irritation,No
+2.58,5,dry,19,irritation,No
+1.69,3,dry,35,redness,No
+4.15,3,oily,55,mild irritation,Yes
+5.66,3,oily,39,mild irritation,Yes
+5.33,2,dry,44,redness,Yes
+2.68,5,oily,18,no reaction,No
+4.79,3,dry,52,redness,Yes
+3.28,5,oily,21,no reaction,Yes
+0.74,2,oily,26,no reaction,No
+7.64,2,dry,79,redness,Yes
+6.56,2,dry,66,redness,Yes
+7.92,5,oily,35,mild irritation,Yes
+6.67,4,dry,49,redness,Yes
+4.18,2,oily,33,mild irritation,Yes
+5.75,3,oily,37,mild irritation,Yes
+2.29,4,dry,75,redness,Yes
+3.47,5,dry,51,redness,Yes
+7.24,2,dry,24,irritation,Yes
+1.92,5,dry,50,redness,No
+5.02,3,oily,40,mild irritation,Yes
+6.21,2,oily,30,mild irritation,Yes
+3.81,3,oily,26,no reaction,Yes
+5.34,3,oily,27,no reaction,Yes
+2.76,4,dry,19,irritation,No
+7.35,5,dry,68,redness,Yes
+7.52,2,oily,74,mild irritation,Yes
+5.02,4,dry,31,redness,Yes
+1.82,5,oily,34,mild irritation,No
+2.21,4,oily,43,mild irritation,No
+3.57,4,oily,73,mild irritation,No
+3.16,5,dry,77,redness,Yes
+4.07,3,oily,55,mild irritation,Yes
+7.57,5,dry,38,redness,Yes
+7.25,2,oily,43,mild irritation,Yes
+3.18,2,oily,76,mild irritation,No
+4.71,2,oily,79,mild irritation,Yes
+4.27,2,oily,73,mild irritation,Yes
+7.35,2,dry,64,redness,Yes
+5.42,4,oily,55,mild irritation,Yes
+7.98,2,oily,56,mild irritation,Yes
+3.98,2,dry,75,redness,Yes
+2.14,3,dry,77,redness,Yes
+1.57,3,dry,39,redness,No
+7.97,5,oily,44,mild irritation,Yes
+7.78,2,dry,79,redness,Yes
+3.66,2,oily,61,mild irritation,No
+5.7,3,oily,18,no reaction,Yes
+6.9,5,oily,22,no reaction,Yes
+7.83,2,dry,33,redness,Yes
+3.95,2,dry,42,redness,Yes
+5.95,4,dry,53,redness,Yes
+4.75,4,dry,47,redness,Yes
+3.28,5,dry,74,redness,Yes
+1.74,5,dry,34,redness,No
+1.69,3,dry,50,redness,No
+7.31,3,dry,24,irritation,Yes
+7.55,3,oily,74,mild irritation,Yes
+2.98,5,oily,44,mild irritation,No
+7.23,2,oily,66,mild irritation,Yes
+2.43,2,oily,78,mild irritation,No
+3.71,2,dry,66,redness,Yes
+2.68,5,dry,39,redness,Yes
+3.89,5,oily,44,mild irritation,No
+6.08,3,dry,48,redness,Yes
+6.36,5,dry,70,redness,Yes
+7.04,4,oily,45,mild irritation,Yes
+5.95,4,oily,76,mild irritation,Yes
+5.04,3,oily,65,mild irritation,Yes
+7.03,4,oily,45,mild irritation,Yes
+3.43,4,dry,71,redness,Yes
+7.3,4,dry,67,redness,Yes
+3.97,4,oily,66,mild irritation,No
+3.86,2,dry,29,irritation,Yes
+5.53,4,oily,40,mild irritation,Yes
+4.16,2,dry,56,redness,Yes
+5.52,3,dry,68,redness,Yes
+1.61,3,dry,61,redness,No
+1.36,5,dry,43,redness,No
+6.32,3,dry,51,redness,Yes
+5.91,2,oily,32,mild irritation,Yes
+4.34,3,oily,53,mild irritation,Yes
+1.22,5,dry,46,redness,No
+6.69,4,dry,46,redness,Yes
+4.62,4,oily,21,no reaction,Yes
+5.29,5,dry,25,irritation,Yes
+5.73,2,dry,57,redness,Yes
+0.63,3,dry,52,redness,No
+7.21,3,oily,19,no reaction,Yes
+2.52,4,dry,40,redness,Yes
+5.75,4,oily,36,mild irritation,Yes
+1.71,5,oily,25,no reaction,No
+4.11,3,oily,67,mild irritation,Yes
+2.86,3,oily,79,mild irritation,No
+2.1,3,dry,37,redness,Yes
+4.56,5,dry,74,redness,Yes
+1.25,4,oily,68,mild irritation,No
+4.84,4,dry,38,redness,Yes
+3.07,5,oily,62,mild irritation,No
+5,3,oily,30,mild irritation,Yes
+0.86,4,oily,51,mild irritation,No
+6.89,3,oily,44,mild irritation,Yes
+0.99,2,oily,42,mild irritation,No
+7.18,5,dry,57,redness,Yes
+3.66,2,dry,79,redness,Yes
+2.37,2,oily,55,mild irritation,No
+3.67,2,oily,68,mild irritation,No
+0.54,4,dry,39,redness,No
+1.63,4,dry,25,irritation,No
+3.91,3,dry,73,redness,Yes
+0.62,3,dry,79,redness,No
+5.55,4,oily,19,no reaction,Yes
+6.53,2,oily,57,mild irritation,Yes
+2.35,2,oily,18,no reaction,No
+3.64,5,oily,36,mild irritation,No
+2.33,5,oily,37,mild irritation,No
+0.86,3,dry,56,redness,No
+3.29,3,oily,75,mild irritation,No
+5.44,3,dry,30,redness,Yes
+2.81,2,oily,43,mild irritation,No
+1.06,3,dry,52,redness,No
+3.34,5,oily,33,mild irritation,No
+4.36,3,dry,21,irritation,Yes
+1.88,3,oily,43,mild irritation,No
+3.73,3,dry,65,redness,Yes
+6.74,4,dry,75,redness,Yes
+4.71,4,oily,57,mild irritation,Yes
+3.89,2,oily,48,mild irritation,No
+4.18,2,dry,23,irritation,Yes
+6.09,2,dry,78,redness,Yes
+2.15,5,oily,32,mild irritation,No
+1.89,3,oily,61,mild irritation,No
+6.12,4,oily,61,mild irritation,Yes
+3.65,3,oily,50,mild irritation,No
+6.38,4,oily,54,mild irritation,Yes
+3.4,5,oily,32,mild irritation,No
+0.97,2,dry,34,redness,No
+5.62,5,dry,32,redness,Yes
+7.44,5,oily,49,mild irritation,Yes
+6.71,5,oily,57,mild irritation,Yes
+6.49,4,dry,42,redness,Yes
+4.8,3,oily,75,mild irritation,Yes
+5.52,3,oily,64,mild irritation,Yes
+2.7,2,oily,19,no reaction,No
+7.41,3,oily,47,mild irritation,Yes
+7.14,5,oily,29,no reaction,Yes
+6.83,3,dry,43,redness,Yes
+5.62,5,dry,27,irritation,Yes
+7.97,5,dry,18,irritation,Yes
+7.31,2,oily,58,mild irritation,Yes
+6.38,5,oily,38,mild irritation,Yes
+6.2,5,dry,51,redness,Yes
+5.48,5,dry,40,redness,Yes
+7.85,5,dry,73,redness,Yes
+4.84,3,dry,36,redness,Yes
+5.54,2,dry,52,redness,Yes
+5.02,5,oily,25,no reaction,Yes
+5.07,3,oily,46,mild irritation,Yes
+6.96,3,oily,74,mild irritation,Yes
+5.93,3,oily,33,mild irritation,Yes
+1.38,5,oily,76,mild irritation,No
+1.91,4,oily,64,mild irritation,No
+6.23,3,dry,69,redness,Yes
+7.36,3,dry,40,redness,Yes
+3.56,4,dry,40,redness,Yes
+2.51,3,dry,50,redness,Yes
+5.53,2,oily,72,mild irritation,Yes
+2.95,4,dry,67,redness,Yes
+4.15,2,dry,52,redness,Yes
+6.75,3,oily,26,no reaction,Yes
+6.5,5,oily,63,mild irritation,Yes
+3.75,5,oily,46,mild irritation,No
+6.5,4,oily,74,mild irritation,Yes
+2.04,4,oily,30,mild irritation,No
+1.86,4,oily,40,mild irritation,No
+7.3,5,oily,40,mild irritation,Yes
+6.9,4,oily,79,mild irritation,Yes
+6.16,3,oily,56,mild irritation,Yes
+1.36,3,oily,45,mild irritation,No
+6.23,5,oily,54,mild irritation,Yes
+4.36,2,oily,60,mild irritation,Yes
+7.08,5,oily,74,mild irritation,Yes
+0.96,3,dry,51,redness,No
+2.78,3,oily,20,no reaction,No
+1.39,3,dry,52,redness,No
+3.83,5,dry,77,redness,Yes
+2.6,3,dry,40,redness,Yes
+0.6,2,dry,67,redness,No
+2.5,5,dry,67,redness,Yes
+5,5,oily,70,mild irritation,Yes
+2.53,5,oily,64,mild irritation,No
+1.87,2,dry,75,redness,No
+3.84,5,dry,39,redness,Yes
+2.73,2,dry,64,redness,Yes
+3.99,4,oily,24,no reaction,Yes
+5.58,4,dry,62,redness,Yes
+2.81,4,dry,58,redness,Yes
+4.33,2,oily,41,mild irritation,Yes
+5,2,dry,50,redness,Yes
+1.25,5,oily,47,mild irritation,No
+7.89,3,dry,65,redness,Yes
+3.86,5,dry,74,redness,Yes
+0.83,4,dry,54,redness,No
+3.9,5,dry,43,redness,Yes
+4.18,5,dry,79,redness,Yes
+2.56,5,oily,54,mild irritation,No
+6.65,5,dry,41,redness,Yes
+6.5,3,dry,26,irritation,Yes
+2.39,5,dry,21,irritation,No
+6.96,5,oily,64,mild irritation,Yes
+6.6,4,oily,43,mild irritation,Yes
+1.97,4,dry,75,redness,No
+6.08,4,dry,60,redness,Yes
+2.25,5,dry,62,redness,Yes
+0.91,3,dry,32,redness,No
+3.92,4,oily,26,no reaction,Yes
+3.12,2,oily,25,no reaction,Yes
+4.88,4,oily,76,mild irritation,Yes
+5.19,4,oily,60,mild irritation,Yes
+3.51,4,oily,50,mild irritation,No
+2.41,2,oily,77,mild irritation,No
+5.98,4,oily,53,mild irritation,Yes
+5.57,3,dry,31,redness,Yes
+0.61,2,dry,66,redness,No
+1.85,2,oily,39,mild irritation,No
+3.1,2,oily,70,mild irritation,No
+3.39,2,dry,43,redness,Yes
+5.96,2,oily,46,mild irritation,Yes
+3.04,4,oily,26,no reaction,Yes
+7.45,3,oily,21,no reaction,Yes
+3.57,2,oily,70,mild irritation,No
+4.7,3,oily,23,no reaction,Yes
+3.53,3,dry,76,redness,Yes
+0.98,5,dry,34,redness,No
+1.29,4,oily,72,mild irritation,No
+4.57,4,oily,47,mild irritation,Yes
+7.27,2,oily,64,mild irritation,Yes
+6.66,3,oily,74,mild irritation,Yes
+2.26,3,dry,75,redness,Yes
+2.69,5,dry,31,redness,Yes
+5.42,5,oily,24,no reaction,Yes
+4.47,4,oily,42,mild irritation,Yes
+1.79,3,dry,50,redness,No
+3.95,2,dry,36,redness,Yes
+7.29,5,dry,43,redness,Yes
+4.78,5,oily,40,mild irritation,Yes
+7.13,5,dry,55,redness,Yes
+4.97,3,oily,61,mild irritation,Yes
+2.19,3,oily,55,mild irritation,No
+3.19,4,dry,50,redness,Yes
+7.36,5,oily,51,mild irritation,Yes
+5.48,2,dry,52,redness,Yes
+1.42,2,oily,42,mild irritation,No
+6.69,4,dry,22,irritation,Yes
+1.77,2,dry,72,redness,No
+6.83,4,dry,43,redness,Yes
+3.57,3,oily,66,mild irritation,No
+4.15,4,dry,79,redness,Yes
+4.81,2,dry,67,redness,Yes
+7.05,4,dry,57,redness,Yes
+2.34,3,oily,33,mild irritation,No
+0.94,2,oily,57,mild irritation,No
+5.37,5,dry,66,redness,Yes
+2.05,5,dry,63,redness,Yes
+7.01,5,oily,72,mild irritation,Yes
+5.52,4,dry,22,irritation,Yes
+1.98,5,oily,35,mild irritation,No
+5.72,4,oily,55,mild irritation,Yes
+3.6,2,oily,21,no reaction,Yes
+5.86,3,dry,42,redness,Yes
+2.25,4,oily,25,no reaction,No
+7.72,5,oily,74,mild irritation,Yes
+5.78,4,oily,23,no reaction,Yes
+7.83,4,dry,32,redness,Yes
+6.44,5,oily,23,no reaction,Yes
+4.61,2,dry,25,irritation,Yes
+3.22,4,dry,61,redness,Yes
+4.49,5,oily,71,mild irritation,Yes
+7.77,3,dry,21,irritation,Yes
+5.08,2,dry,21,irritation,Yes
+2.13,2,oily,49,mild irritation,No
+3,3,dry,74,redness,Yes
+3.9,5,oily,55,mild irritation,No
+5.68,3,dry,32,redness,Yes
+7.61,3,dry,51,redness,Yes
+7.47,4,oily,65,mild irritation,Yes
+7.07,5,dry,69,redness,Yes
+5.94,5,oily,63,mild irritation,Yes
+5.55,4,dry,25,irritation,Yes
+5.59,3,oily,61,mild irritation,Yes
+2.98,2,oily,28,no reaction,No
+2.97,2,oily,42,mild irritation,No
+2.11,3,dry,18,irritation,No
+3.12,3,oily,66,mild irritation,No
+1.62,2,dry,68,redness,No
+5.14,5,dry,67,redness,Yes
+2.12,4,dry,33,redness,Yes
+1.55,2,dry,36,redness,No
+4.1,3,dry,69,redness,Yes
+5.14,4,dry,67,redness,Yes
+4.64,3,dry,56,redness,Yes
+4.69,3,oily,35,mild irritation,Yes
+4.99,2,oily,51,mild irritation,Yes
+0.98,3,dry,35,redness,No
+2.98,5,oily,44,mild irritation,No
+6.67,5,dry,24,irritation,Yes
+4,4,dry,39,redness,Yes
+7.72,3,dry,48,redness,Yes
+3.66,4,oily,64,mild irritation,No
+3.8,3,oily,66,mild irritation,No
+7.33,4,oily,75,mild irritation,Yes
+4.33,4,oily,22,no reaction,Yes
+2.3,4,dry,77,redness,Yes
+7.95,5,oily,53,mild irritation,Yes
+4.82,2,dry,26,irritation,Yes
+1.07,2,oily,65,mild irritation,No
+5.62,2,oily,50,mild irritation,Yes
+3.15,3,dry,63,redness,Yes
+5.69,3,dry,32,redness,Yes
+5.52,4,oily,69,mild irritation,Yes
+2.37,4,oily,77,mild irritation,No
+0.75,3,dry,67,redness,No
+0.62,4,dry,46,redness,No
+2.8,4,dry,43,redness,Yes
+5.79,3,oily,36,mild irritation,Yes
+4.16,4,oily,24,no reaction,Yes
+3.07,4,oily,65,mild irritation,No
+4.74,3,dry,50,redness,Yes
+3.05,4,oily,25,no reaction,Yes
+0.68,4,oily,58,mild irritation,No
+6.5,5,oily,76,mild irritation,Yes
+0.83,3,oily,29,no reaction,No
+4.71,3,dry,56,redness,Yes
+7.97,4,oily,60,mild irritation,Yes
+0.52,2,dry,64,redness,No
+2.06,2,oily,63,mild irritation,No
+3.92,2,dry,57,redness,Yes
+1.75,4,dry,27,irritation,No
+3.08,2,oily,49,mild irritation,No
+6.26,4,oily,77,mild irritation,Yes
+4.31,5,dry,29,irritation,Yes
+7.69,5,dry,43,redness,Yes
+3.62,3,dry,24,irritation,Yes
+5.46,4,oily,65,mild irritation,Yes
+4.71,3,dry,48,redness,Yes
+1.27,3,oily,25,no reaction,No
+2.33,3,dry,79,redness,Yes
+4.23,3,oily,55,mild irritation,Yes
+4.36,2,dry,33,redness,Yes
+6.26,4,oily,20,no reaction,Yes
+6.24,3,oily,28,no reaction,Yes
+0.84,2,dry,48,redness,No
+4.53,3,oily,59,mild irritation,Yes
+7.5,2,oily,45,mild irritation,Yes
+5.67,5,dry,55,redness,Yes
+6.64,5,oily,60,mild irritation,Yes
+7.92,2,oily,32,mild irritation,Yes
+2.51,3,oily,61,mild irritation,No
+4.97,2,dry,35,redness,Yes
+5.26,5,oily,46,mild irritation,Yes
+6.11,4,oily,78,mild irritation,Yes
+2.46,3,oily,55,mild irritation,No
+3.68,2,oily,36,mild irritation,No
+4.48,2,dry,39,redness,Yes
+7.51,4,oily,77,mild irritation,Yes
+2.86,3,dry,51,redness,Yes
+3.66,5,oily,49,mild irritation,No
+2.4,5,dry,51,redness,Yes
+5.37,3,dry,25,irritation,Yes
+2.08,5,oily,58,mild irritation,No
+4.4,4,oily,79,mild irritation,Yes
+2.07,4,oily,67,mild irritation,No
+6.79,2,oily,78,mild irritation,Yes
+2.28,2,oily,21,no reaction,No
+0.52,3,oily,71,mild irritation,No
+1.12,3,dry,50,redness,No
+3.7,3,oily,78,mild irritation,No
+6.18,4,dry,56,redness,Yes
+3.86,4,oily,67,mild irritation,No
+3.83,3,dry,22,irritation,Yes
+6.55,5,oily,30,mild irritation,Yes
+5.14,3,oily,19,no reaction,Yes
+1.82,2,oily,33,mild irritation,No
+1.56,2,oily,52,mild irritation,No
+5.08,4,oily,77,mild irritation,Yes
+7.1,4,oily,57,mild irritation,Yes
+7.22,4,oily,20,no reaction,Yes
+7.39,3,oily,76,mild irritation,Yes
+1.22,2,oily,62,mild irritation,No
+3.01,5,oily,21,no reaction,Yes
+5.75,3,dry,26,irritation,Yes
+7.05,5,dry,32,redness,Yes
+6.58,4,dry,52,redness,Yes
+4.66,2,dry,31,redness,Yes
+4.16,5,oily,54,mild irritation,Yes
+7.52,2,dry,77,redness,Yes
+3.49,4,oily,71,mild irritation,No
+2,4,oily,65,mild irritation,No
+7.2,2,dry,79,redness,Yes
+5.72,4,oily,48,mild irritation,Yes
+3.64,3,oily,50,mild irritation,No
+7.82,4,dry,38,redness,Yes
+1.88,5,dry,46,redness,No
+7.46,5,dry,65,redness,Yes
+6.4,4,dry,31,redness,Yes
+4.17,3,dry,28,irritation,Yes
+0.82,3,oily,55,mild irritation,No
+5.55,3,oily,19,no reaction,Yes
+3.41,4,oily,23,no reaction,Yes
+0.8,5,dry,40,redness,No
+2.69,3,dry,51,redness,Yes
+6.2,2,dry,20,irritation,Yes
+5,2,dry,32,redness,Yes
+5.97,2,dry,45,redness,Yes
+0.73,5,oily,70,mild irritation,No
+5.25,5,oily,39,mild irritation,Yes
+4.83,5,oily,23,no reaction,Yes
+7.72,4,oily,33,mild irritation,Yes
+6.23,5,oily,47,mild irritation,Yes
+1.37,2,oily,77,mild irritation,No
+0.79,5,oily,34,mild irritation,No
+0.84,2,dry,30,redness,No
+5.36,3,dry,32,redness,Yes
+5.11,5,oily,18,no reaction,Yes
+1.26,4,oily,33,mild irritation,No
+4.68,4,dry,63,redness,Yes
+4.69,3,oily,38,mild irritation,Yes
+1.03,4,oily,39,mild irritation,No
+3.92,3,dry,36,redness,Yes
+7.15,3,dry,53,redness,Yes
+4.34,3,oily,39,mild irritation,Yes
+1.23,2,dry,54,redness,No
+4.83,4,dry,74,redness,Yes
+2.4,5,oily,63,mild irritation,No
+5.58,2,oily,40,mild irritation,Yes
+3.9,5,dry,25,irritation,Yes
+7.11,3,oily,50,mild irritation,Yes
+5.5,2,dry,59,redness,Yes
+6.58,4,dry,69,redness,Yes
+4.11,5,dry,25,irritation,Yes
+0.52,3,dry,52,redness,No
+0.53,3,oily,71,mild irritation,No
+7.29,2,oily,32,mild irritation,Yes
+4.51,5,dry,77,redness,Yes
+0.51,4,dry,42,redness,No
+6.27,5,oily,34,mild irritation,Yes
+2.27,4,oily,34,mild irritation,No
+5.98,5,oily,75,mild irritation,Yes
+5.86,3,oily,47,mild irritation,Yes
+0.77,2,dry,56,redness,No
+7.39,4,dry,73,redness,Yes
+2.97,5,oily,42,mild irritation,No
+1.04,3,oily,19,no reaction,No
+7.43,4,oily,25,no reaction,Yes
+4.01,4,dry,34,redness,Yes
+4.32,2,oily,28,no reaction,Yes
+0.51,4,dry,69,redness,No
+4.25,2,dry,44,redness,Yes
+7.78,2,dry,76,redness,Yes
+7.74,4,oily,31,mild irritation,Yes
+5.43,4,oily,40,mild irritation,Yes
+1.59,4,dry,22,irritation,No
+1.26,4,dry,35,redness,No
+2.06,4,oily,47,mild irritation,No
+5.84,3,dry,34,redness,Yes
+3.54,4,oily,74,mild irritation,No
+5.47,5,dry,61,redness,Yes
+2.52,5,dry,78,redness,Yes
+6.11,5,oily,74,mild irritation,Yes
+1.1,4,oily,61,mild irritation,No
+6.9,3,oily,19,no reaction,Yes
+3.35,5,oily,24,no reaction,Yes
+5.19,5,oily,18,no reaction,Yes
+3.7,4,oily,50,mild irritation,No
+3.68,5,dry,71,redness,Yes
+3.05,2,dry,52,redness,Yes
+0.82,4,dry,35,redness,No
+3.84,2,dry,30,redness,Yes
+7.3,3,oily,28,no reaction,Yes
+1.83,4,dry,30,redness,No
+7.77,2,dry,59,redness,Yes
+2.92,3,dry,60,redness,Yes
+1.67,3,dry,66,redness,No
+7.65,2,dry,78,redness,Yes
+4.93,5,dry,75,redness,Yes
+7.51,5,oily,70,mild irritation,Yes
+6.64,2,dry,18,irritation,Yes
+4.8,5,oily,70,mild irritation,Yes
+2.63,5,oily,58,mild irritation,No
+6,2,dry,52,redness,Yes
+5.56,2,oily,32,mild irritation,Yes
+2.48,4,dry,34,redness,Yes
+6.29,3,oily,51,mild irritation,Yes
+7.84,5,dry,59,redness,Yes
+1.17,3,dry,59,redness,No
+2.41,4,dry,38,redness,Yes
+1.15,5,dry,41,redness,No
+2.42,2,oily,58,mild irritation,No
+1.63,4,oily,34,mild irritation,No
+2.26,2,oily,70,mild irritation,No
+6.69,5,dry,36,redness,Yes
+2.83,3,oily,71,mild irritation,No
+2.98,5,dry,41,redness,Yes
+6.77,3,dry,74,redness,Yes
+6.97,3,dry,51,redness,Yes
+1.48,3,oily,33,mild irritation,No
+7.53,4,dry,50,redness,Yes
+7.49,3,dry,49,redness,Yes
+0.97,4,oily,25,no reaction,No
+2.39,3,dry,66,redness,Yes
+3.36,4,dry,78,redness,Yes
+6.05,4,oily,34,mild irritation,Yes
+6.99,2,dry,25,irritation,Yes
+3.02,2,dry,27,irritation,Yes
+4.77,4,oily,49,mild irritation,Yes
+4.71,2,dry,64,redness,Yes
+2.72,4,dry,39,redness,Yes
+4.38,5,oily,54,mild irritation,Yes
+1.07,2,oily,68,mild irritation,No
+0.86,3,oily,27,no reaction,No
+3.83,3,dry,25,irritation,Yes
+0.67,4,oily,76,mild irritation,No
+6.62,4,dry,58,redness,Yes
+6.85,3,oily,34,mild irritation,Yes
+6.16,5,dry,28,irritation,Yes
+1.96,2,dry,44,redness,No
+4.4,5,dry,61,redness,Yes
+4.51,4,oily,75,mild irritation,Yes
+4.99,2,oily,53,mild irritation,Yes
+3.08,3,dry,49,redness,Yes
+4.47,4,dry,49,redness,Yes
+7.04,3,oily,53,mild irritation,Yes
+4.75,4,oily,26,no reaction,Yes
+3.49,3,dry,37,redness,Yes
+4.76,3,dry,38,redness,Yes
+3.51,5,dry,68,redness,Yes
+6.24,4,oily,42,mild irritation,Yes
+1.61,4,dry,34,redness,No
+7.47,5,dry,47,redness,Yes
+1.65,4,dry,36,redness,No
+6.68,2,oily,55,mild irritation,Yes
+2.84,5,oily,62,mild irritation,No
+6.79,2,dry,39,redness,Yes
+7.37,2,oily,50,mild irritation,Yes
+2.29,4,oily,69,mild irritation,No
+3.71,3,dry,65,redness,Yes
+5.58,2,oily,36,mild irritation,Yes
+5.16,2,dry,31,redness,Yes
+4.27,2,oily,31,mild irritation,Yes
+7.41,3,oily,52,mild irritation,Yes
+1.61,2,oily,49,mild irritation,No
+0.74,2,dry,59,redness,No
+7.64,5,dry,37,redness,Yes
+4.84,4,oily,21,no reaction,Yes
+7.66,2,dry,20,irritation,Yes
+5.06,4,dry,39,redness,Yes
+2.92,3,dry,44,redness,Yes
+7.5,3,dry,31,redness,Yes
+6.67,4,oily,26,no reaction,Yes
+4.59,2,dry,70,redness,Yes
+4.01,4,dry,30,redness,Yes
+6.09,2,dry,33,redness,Yes
+2.37,5,oily,67,mild irritation,No
+2.53,3,dry,62,redness,Yes
+0.57,2,oily,55,mild irritation,No
+3.99,3,dry,74,redness,Yes
+6.51,3,oily,40,mild irritation,Yes
+6.8,5,oily,47,mild irritation,Yes
+2.3,3,dry,56,redness,Yes
+3.47,2,dry,76,redness,Yes
+2.09,4,oily,72,mild irritation,No
+3.31,5,oily,33,mild irritation,No
+2.92,5,oily,54,mild irritation,No
+1.46,2,oily,76,mild irritation,No
+1.05,5,oily,72,mild irritation,No
+6.91,4,oily,34,mild irritation,Yes
+6.3,5,oily,45,mild irritation,Yes
+1.52,3,dry,66,redness,No
+2.65,2,oily,28,no reaction,No
+1.64,5,dry,45,redness,No
+3.31,5,dry,37,redness,Yes
+5.85,4,dry,63,redness,Yes
+4.4,5,oily,64,mild irritation,Yes
+5.9,3,oily,78,mild irritation,Yes
+2.2,5,oily,58,mild irritation,No
+4.39,4,dry,29,irritation,Yes
+3.07,2,oily,51,mild irritation,No
+6.73,3,oily,73,mild irritation,Yes
+7.08,5,oily,27,no reaction,Yes
+1.83,4,dry,61,redness,No
+3.8,5,oily,60,mild irritation,No
+3.28,2,oily,46,mild irritation,No
+1.28,3,dry,42,redness,No
+2.24,2,oily,21,no reaction,No
+4.81,4,oily,40,mild irritation,Yes
+3.34,4,dry,79,redness,Yes
+7.64,3,oily,59,mild irritation,Yes
+4.69,2,dry,45,redness,Yes
+3.79,3,oily,54,mild irritation,No
+6.58,4,oily,39,mild irritation,Yes
+7.14,4,oily,20,no reaction,Yes
+5.01,5,dry,25,irritation,Yes
+2.99,2,oily,52,mild irritation,No
+3.08,3,oily,57,mild irritation,No
+0.93,3,dry,51,redness,No
+7.75,3,oily,78,mild irritation,Yes
+3.45,5,dry,79,redness,Yes
+4.74,5,oily,24,no reaction,Yes
+2.84,2,dry,62,redness,Yes
+4.83,5,dry,30,redness,Yes
+6.85,4,dry,22,irritation,Yes
+2.27,3,oily,23,no reaction,No
+7.65,3,dry,63,redness,Yes
+7.48,4,oily,27,no reaction,Yes
+3.12,3,oily,57,mild irritation,No
+1,2,dry,74,redness,No
+3.15,5,oily,18,no reaction,Yes
+7.99,5,oily,30,mild irritation,Yes
+5.06,2,dry,27,irritation,Yes
+3.93,3,dry,77,redness,Yes
+6.92,2,dry,38,redness,Yes
+2.58,4,dry,44,redness,Yes
+3.09,2,dry,56,redness,Yes
+7.43,5,dry,53,redness,Yes
+6.73,2,dry,50,redness,Yes
+7.39,3,dry,40,redness,Yes
+2.91,2,dry,62,redness,Yes
+1.95,3,dry,28,irritation,No
+5.77,4,oily,43,mild irritation,Yes
+2.95,2,dry,50,redness,Yes
+5.78,5,oily,32,mild irritation,Yes
+4.17,2,oily,59,mild irritation,Yes
+6.27,2,dry,45,redness,Yes
+1.16,5,oily,62,mild irritation,No
+6.92,3,oily,22,no reaction,Yes
+2.23,2,oily,67,mild irritation,No
+1.05,3,dry,38,redness,No
+4.71,2,dry,49,redness,Yes
+5.12,4,oily,67,mild irritation,Yes
+7.19,5,oily,20,no reaction,Yes
+4.02,5,dry,18,irritation,Yes
+7.24,4,oily,22,no reaction,Yes
+3.9,4,dry,57,redness,Yes
+6.27,5,dry,33,redness,Yes
+4.56,3,oily,49,mild irritation,Yes
+5.69,5,oily,45,mild irritation,Yes
+7.41,3,dry,29,irritation,Yes
+7.43,5,oily,51,mild irritation,Yes
+0.73,2,oily,42,mild irritation,No
+1.87,2,dry,26,irritation,No
+6.49,4,dry,40,redness,Yes
+5.92,5,dry,50,redness,Yes
+4.66,3,oily,20,no reaction,Yes
+3.52,5,oily,67,mild irritation,No
+4.25,5,dry,70,redness,Yes
+1.44,5,dry,58,redness,No
+0.57,4,oily,34,mild irritation,No
+1.6,3,dry,23,irritation,No
+5.43,5,oily,33,mild irritation,Yes
+1.56,3,oily,43,mild irritation,No
+6.69,4,oily,38,mild irritation,Yes
+5.22,3,dry,46,redness,Yes
+2.16,5,dry,33,redness,Yes
+0.69,4,oily,39,mild irritation,No
+5.26,3,oily,45,mild irritation,Yes
+4.01,3,oily,52,mild irritation,Yes
+1.03,3,dry,72,redness,No
+1.2,2,oily,35,mild irritation,No
+5.07,2,dry,32,redness,Yes
+1.88,4,oily,27,no reaction,No
+1.13,2,dry,70,redness,No
+1.19,2,dry,22,irritation,No
+2.56,4,dry,21,irritation,No
+5.73,5,oily,68,mild irritation,Yes
+7.79,3,oily,45,mild irritation,Yes
+1.6,4,dry,29,irritation,No
+4.9,5,oily,33,mild irritation,Yes
+1.54,3,oily,41,mild irritation,No
+3.52,5,oily,63,mild irritation,No
+3.06,4,dry,48,redness,Yes
+0.69,4,oily,28,no reaction,No
+4.73,2,dry,59,redness,Yes
+1.2,2,oily,65,mild irritation,No
+3.42,2,oily,60,mild irritation,No
+7.91,5,oily,46,mild irritation,Yes
+5.76,3,oily,57,mild irritation,Yes
+2.95,2,oily,38,mild irritation,No
+5.56,4,dry,45,redness,Yes
+5.13,2,oily,55,mild irritation,Yes
+2.73,4,dry,30,redness,Yes
+5.74,5,oily,74,mild irritation,Yes
+1.79,4,oily,69,mild irritation,No
+2.88,3,oily,19,no reaction,No
+1.89,5,dry,50,redness,No
+0.66,5,oily,31,mild irritation,No
+4.17,2,dry,50,redness,Yes
+1.37,3,dry,37,redness,No
+4.75,5,dry,64,redness,Yes
+1.83,2,oily,58,mild irritation,No
+5.15,3,oily,46,mild irritation,Yes
+2.72,2,dry,25,irritation,No
+2.91,3,oily,68,mild irritation,No
+5.03,3,oily,34,mild irritation,Yes
+1.67,2,dry,40,redness,No
+5.97,5,dry,52,redness,Yes
+5.71,2,dry,48,redness,Yes
+2.05,4,oily,19,no reaction,No
+3.68,5,dry,41,redness,Yes
+0.61,4,oily,62,mild irritation,No
+0.74,4,oily,52,mild irritation,No
+3.31,5,dry,26,irritation,Yes
+4.91,4,oily,58,mild irritation,Yes
+6.75,3,dry,40,redness,Yes
+2.09,5,dry,32,redness,Yes
+5.96,4,dry,40,redness,Yes
+7.92,3,oily,73,mild irritation,Yes
+0.56,2,dry,53,redness,No
+4.4,3,oily,54,mild irritation,Yes
+5.87,3,dry,69,redness,Yes
+3.41,3,oily,49,mild irritation,No
+5.33,4,oily,47,mild irritation,Yes
+3.87,2,dry,70,redness,Yes
+7.27,3,oily,20,no reaction,Yes
+1.25,2,oily,40,mild irritation,No
+2.75,3,oily,20,no reaction,No
+7.93,5,oily,58,mild irritation,Yes
+5.96,2,dry,52,redness,Yes
+2.31,4,dry,46,redness,Yes
+0.56,5,oily,30,mild irritation,No
+5.33,2,dry,27,irritation,Yes
+7.66,5,oily,43,mild irritation,Yes
+6.85,3,oily,42,mild irritation,Yes
+1.76,2,dry,21,irritation,No
+5.77,4,oily,63,mild irritation,Yes
+5.33,2,oily,48,mild irritation,Yes
+1.75,5,dry,22,irritation,No
+6.8,5,oily,73,mild irritation,Yes
+4.76,4,oily,73,mild irritation,Yes
+3.26,5,oily,66,mild irritation,No
+7.95,3,dry,37,redness,Yes
+2.74,3,oily,75,mild irritation,No
+5.17,4,dry,75,redness,Yes
+7.35,5,oily,70,mild irritation,Yes
+4.57,3,oily,51,mild irritation,Yes
+5.73,5,oily,71,mild irritation,Yes
+2.02,2,dry,39,redness,Yes
+4.34,2,dry,29,irritation,Yes
+5.88,2,dry,27,irritation,Yes
+6.75,5,dry,69,redness,Yes
+7.3,3,dry,21,irritation,Yes
+3.89,5,dry,69,redness,Yes
+4.16,2,oily,19,no reaction,Yes
+6.62,4,oily,65,mild irritation,Yes
+3.34,3,oily,21,no reaction,Yes
+4,5,oily,73,mild irritation,Yes
+6.37,5,oily,57,mild irritation,Yes
+1.51,2,dry,42,redness,No
+1.73,4,oily,39,mild irritation,No
+1.86,2,oily,24,no reaction,No
+1.66,4,dry,35,redness,No
+0.98,2,dry,58,redness,No
+1.97,5,oily,78,mild irritation,No
+0.68,2,oily,28,no reaction,No
+3.95,2,dry,34,redness,Yes
+2.7,4,oily,41,mild irritation,No
+1.37,5,oily,41,mild irritation,No
+1.13,2,oily,58,mild irritation,No
+2.41,5,oily,64,mild irritation,No
+7.66,5,dry,73,redness,Yes
+2.2,4,dry,54,redness,Yes
+3.66,4,oily,59,mild irritation,No
+4.34,2,dry,47,redness,Yes
+5.87,2,oily,51,mild irritation,Yes
+3.73,3,oily,72,mild irritation,No
+2.58,4,oily,55,mild irritation,No
+4.86,5,dry,78,redness,Yes
+5.92,4,oily,33,mild irritation,Yes
+6.57,3,dry,69,redness,Yes
+4.88,5,dry,68,redness,Yes
+5.76,5,oily,34,mild irritation,Yes
+3.27,3,oily,48,mild irritation,No
+1.47,2,dry,62,redness,No
+4.26,3,oily,38,mild irritation,Yes
+4.32,5,oily,62,mild irritation,Yes
+3.27,2,oily,75,mild irritation,No
+7.18,5,oily,49,mild irritation,Yes
+2.33,2,oily,52,mild irritation,No
+3.22,4,dry,42,redness,Yes
+2.66,2,oily,46,mild irritation,No
+3.85,2,dry,74,redness,Yes
+4.62,4,oily,44,mild irritation,Yes
+7.25,3,oily,28,no reaction,Yes
+3.96,3,oily,76,mild irritation,No
+4.43,2,oily,32,mild irritation,Yes
+7.08,3,oily,26,no reaction,Yes
+2.14,3,dry,68,redness,Yes
+1.48,2,dry,25,irritation,No
+4.2,2,oily,50,mild irritation,Yes
+2.62,4,oily,69,mild irritation,No
+1.83,2,dry,60,redness,No
+5.44,3,oily,69,mild irritation,Yes
+1.04,2,oily,33,mild irritation,No
+4.65,5,oily,33,mild irritation,Yes
+1,2,dry,62,redness,No
+2.51,2,dry,54,redness,Yes
+5.3,2,oily,20,no reaction,Yes
+6.9,3,dry,46,redness,Yes
+4.91,4,oily,68,mild irritation,Yes
+7.95,2,oily,28,no reaction,Yes
+6.61,2,oily,19,no reaction,Yes
+3.78,5,oily,36,mild irritation,No
+1.98,3,oily,75,mild irritation,No
+4.92,2,oily,51,mild irritation,Yes
+2.29,3,dry,57,redness,Yes
+3.19,2,oily,46,mild irritation,No
+3.67,2,dry,25,irritation,Yes
+6.53,4,dry,71,redness,Yes
+5.29,5,oily,20,no reaction,Yes
+3.69,3,dry,64,redness,Yes
+0.78,3,oily,70,mild irritation,No
+2.42,2,oily,45,mild irritation,No
+6.07,5,dry,61,redness,Yes
+7.23,3,dry,36,redness,Yes
+1.65,5,oily,22,no reaction,No
+7.64,5,dry,48,redness,Yes
+2.83,3,dry,47,redness,Yes
+1.42,5,dry,75,redness,No
+2.81,3,oily,78,mild irritation,No
+7.72,5,dry,68,redness,Yes
+4.06,4,dry,26,irritation,Yes
+6.02,5,oily,77,mild irritation,Yes
+6.31,3,dry,77,redness,Yes
+3.14,5,dry,72,redness,Yes
+3.53,2,dry,61,redness,Yes
+7.47,2,oily,65,mild irritation,Yes
+6.73,4,oily,36,mild irritation,Yes
+1.94,5,oily,19,no reaction,No
+0.59,5,dry,53,redness,No
+4.86,3,dry,33,redness,Yes
+4.51,4,oily,67,mild irritation,Yes
+2.01,2,oily,65,mild irritation,No
+2.41,2,oily,25,no reaction,No
+7.12,2,dry,66,redness,Yes
+7.32,4,dry,75,redness,Yes
+7.26,5,oily,61,mild irritation,Yes
+7.56,4,dry,32,redness,Yes
+5.39,2,dry,56,redness,Yes
+4.3,2,dry,32,redness,Yes
+3.37,3,dry,31,redness,Yes
+1.32,3,dry,77,redness,No
+7.67,2,oily,43,mild irritation,Yes
+6.6,4,oily,75,mild irritation,Yes
+7.48,3,oily,35,mild irritation,Yes
+6.37,4,dry,44,redness,Yes
+3.25,4,oily,59,mild irritation,No
+1.51,3,oily,79,mild irritation,No
+7.1,4,oily,73,mild irritation,Yes
+5.5,3,oily,25,no reaction,Yes
+0.74,5,dry,70,redness,No
+7.14,4,oily,19,no reaction,Yes
+5.06,5,dry,69,redness,Yes
+2.82,5,oily,20,no reaction,No
+6.57,2,oily,74,mild irritation,Yes
+4.52,3,oily,70,mild irritation,Yes
+2.36,2,dry,35,redness,Yes
+0.99,2,oily,41,mild irritation,No
+0.93,4,oily,64,mild irritation,No
+5.5,5,oily,75,mild irritation,Yes
+4.97,2,dry,59,redness,Yes
+5.38,4,dry,65,redness,Yes
+2.47,2,dry,28,irritation,No
+3.85,3,dry,18,irritation,Yes
+5.41,2,dry,24,irritation,Yes
+2.81,2,oily,23,no reaction,No
+1.2,4,oily,47,mild irritation,No
+1.03,3,oily,67,mild irritation,No
+6.12,5,dry,67,redness,Yes
+1.05,5,oily,42,mild irritation,No
+6.1,5,dry,20,irritation,Yes
+3.61,2,oily,24,no reaction,Yes
+4.84,3,oily,45,mild irritation,Yes
+7.65,3,dry,71,redness,Yes
+7.79,4,oily,22,no reaction,Yes
+3.02,4,oily,53,mild irritation,No
+6.65,4,dry,70,redness,Yes
+3.53,4,dry,20,irritation,Yes
+4.78,2,oily,56,mild irritation,Yes
+5.01,4,dry,27,irritation,Yes
+3.68,5,oily,73,mild irritation,No
+1.54,2,oily,42,mild irritation,No
+2.8,2,oily,32,mild irritation,No
+4.82,5,dry,74,redness,Yes
+2.93,4,dry,43,redness,Yes
+4.22,3,oily,78,mild irritation,Yes
+6.23,5,oily,45,mild irritation,Yes
+3.32,4,dry,23,irritation,Yes
+3.73,4,oily,47,mild irritation,No
+4.8,3,dry,35,redness,Yes
+3.31,3,oily,28,no reaction,Yes
+4.46,3,oily,72,mild irritation,Yes
+2.56,3,oily,77,mild irritation,No
+4.16,4,dry,40,redness,Yes
+0.95,5,dry,72,redness,No
+5.11,5,dry,65,redness,Yes
+3.46,3,oily,59,mild irritation,No
+7.38,5,dry,44,redness,Yes
+1.01,3,oily,76,mild irritation,No
+6.99,3,dry,21,irritation,Yes
+3.85,5,dry,69,redness,Yes
+0.67,4,oily,44,mild irritation,No
+0.91,5,oily,74,mild irritation,No
+7.18,4,oily,48,mild irritation,Yes
+7.09,2,oily,18,no reaction,Yes
+2.04,5,dry,68,redness,Yes
+5.68,2,oily,58,mild irritation,Yes
+1.11,5,oily,23,no reaction,No
+4.47,3,dry,79,redness,Yes
+1.71,5,dry,18,irritation,No
+0.78,3,oily,59,mild irritation,No
+0.92,2,dry,78,redness,No
+1.74,5,oily,49,mild irritation,No
+0.93,3,dry,25,irritation,No
+2.68,4,dry,29,irritation,No
+6.12,4,oily,72,mild irritation,Yes
+3.72,4,oily,29,no reaction,Yes
+5.24,5,dry,43,redness,Yes
+4.78,4,dry,21,irritation,Yes
+5.6,3,oily,41,mild irritation,Yes
+0.52,5,dry,63,redness,No
+4.37,2,oily,22,no reaction,Yes
+5.4,3,dry,28,irritation,Yes
+6.82,3,oily,79,mild irritation,Yes
+1.55,4,dry,55,redness,No
+3.25,5,dry,35,redness,Yes
+3.01,5,dry,26,irritation,Yes
+1.17,3,dry,68,redness,No
+1.76,2,dry,27,irritation,No
+4.25,2,dry,44,redness,Yes
+7.87,4,oily,76,mild irritation,Yes
+6.89,4,oily,38,mild irritation,Yes
+6.23,3,oily,23,no reaction,Yes
+3.88,4,oily,35,mild irritation,No
+3.5,5,dry,19,irritation,Yes
+0.67,2,dry,35,redness,No
+1.01,2,dry,24,irritation,No
+5.13,4,dry,62,redness,Yes
+1.82,2,oily,67,mild irritation,No
+2.95,2,dry,56,redness,Yes
+7.2,2,oily,71,mild irritation,Yes
+1.08,2,dry,50,redness,No
+3.41,3,dry,36,redness,Yes
+0.77,4,oily,69,mild irritation,No
+5.41,3,dry,26,irritation,Yes
+1.12,5,dry,48,redness,No
+5.27,4,oily,52,mild irritation,Yes
+1.78,4,dry,64,redness,No
+6.46,4,oily,43,mild irritation,Yes
+0.76,5,dry,43,redness,No
+6,5,oily,71,mild irritation,Yes
+5.9,5,dry,49,redness,Yes
+5.61,5,oily,31,mild irritation,Yes
+2.47,4,oily,51,mild irritation,No
+2.12,3,dry,44,redness,Yes
+7.77,3,oily,39,mild irritation,Yes
+2.58,3,oily,56,mild irritation,No
+2.49,4,oily,61,mild irritation,No
+1.81,2,oily,68,mild irritation,No
+6.1,4,dry,76,redness,Yes
+1.51,2,dry,36,redness,No
+3.63,4,oily,26,no reaction,Yes
+2.83,4,oily,51,mild irritation,No
+3.82,3,dry,48,redness,Yes
+7.95,2,oily,21,no reaction,Yes
+1.46,2,oily,20,no reaction,No
+6.67,2,oily,34,mild irritation,Yes
+2.72,5,oily,36,mild irritation,No
+4.46,4,oily,33,mild irritation,Yes
+5.96,2,oily,21,no reaction,Yes
+7.43,3,oily,37,mild irritation,Yes
+7.84,4,dry,42,redness,Yes
+7.31,5,oily,30,mild irritation,Yes
+3.29,5,dry,61,redness,Yes
+5.18,5,oily,70,mild irritation,Yes
+7.43,2,oily,21,no reaction,Yes
+1.95,2,dry,57,redness,No
+1,5,oily,36,mild irritation,No
+1.75,5,dry,45,redness,No
+4.36,5,oily,61,mild irritation,Yes
+1.11,5,oily,50,mild irritation,No
+6.04,2,dry,60,redness,Yes
+6.86,2,dry,54,redness,Yes
+3.9,2,dry,24,irritation,Yes
+4.09,2,oily,52,mild irritation,Yes
+6.58,5,dry,79,redness,Yes
+1.44,3,dry,33,redness,No
+0.86,5,dry,58,redness,No
+6.26,5,oily,60,mild irritation,Yes
+2.59,5,oily,21,no reaction,No
+5.57,4,oily,51,mild irritation,Yes
+0.82,5,dry,28,irritation,No
+6.11,4,dry,66,redness,Yes
+2.26,5,dry,31,redness,Yes
+5.4,5,oily,21,no reaction,Yes
+6.12,4,oily,32,mild irritation,Yes
+2.55,3,oily,63,mild irritation,No
+4.9,2,oily,27,no reaction,Yes
+2.18,3,dry,40,redness,Yes
+7.08,3,oily,48,mild irritation,Yes
+6.47,4,oily,42,mild irritation,Yes
+5.68,4,oily,79,mild irritation,Yes
+3.4,3,oily,37,mild irritation,No
+7.06,3,dry,53,redness,Yes
+6.66,3,dry,27,irritation,Yes
+7.57,2,oily,43,mild irritation,Yes
+2.07,2,oily,26,no reaction,No
+2,3,oily,31,mild irritation,No
+2.04,5,oily,71,mild irritation,No
+1.62,2,dry,37,redness,No
+7.64,2,oily,43,mild irritation,Yes
+2.5,5,oily,37,mild irritation,No
+6.75,5,dry,72,redness,Yes
+5.89,2,oily,73,mild irritation,Yes
+5.64,4,oily,43,mild irritation,Yes
+4.92,2,oily,75,mild irritation,Yes
+7.92,3,dry,40,redness,Yes
+7.67,4,oily,23,no reaction,Yes
+0.73,5,dry,36,redness,No
+6.26,4,oily,23,no reaction,Yes
+7.72,4,dry,36,redness,Yes
+3.79,5,dry,59,redness,Yes
+0.53,4,oily,38,mild irritation,No
+3.06,3,oily,58,mild irritation,No
+3.38,2,dry,48,redness,Yes
+3.25,2,oily,61,mild irritation,No
+5.45,4,oily,25,no reaction,Yes
+5.19,5,oily,37,mild irritation,Yes
+7.23,3,dry,65,redness,Yes
+7.26,2,oily,36,mild irritation,Yes
+4.7,4,dry,46,redness,Yes
+3.3,3,oily,56,mild irritation,No
+6.36,2,dry,71,redness,Yes
+3.71,5,oily,77,mild irritation,No
+5.71,4,dry,64,redness,Yes
+1.79,3,oily,68,mild irritation,No
+4.81,2,dry,62,redness,Yes
+2,2,dry,27,irritation,No
+4.28,4,oily,42,mild irritation,Yes
+5.15,4,oily,50,mild irritation,Yes
+7.93,4,dry,38,redness,Yes
+3.33,3,dry,71,redness,Yes
+1.21,5,dry,68,redness,No
+5.81,2,oily,26,no reaction,Yes
+1.37,4,oily,47,mild irritation,No
+7.09,4,dry,45,redness,Yes
+1.56,4,dry,54,redness,No
+1.94,2,oily,60,mild irritation,No
+4.46,5,oily,44,mild irritation,Yes
+2.39,3,oily,65,mild irritation,No
+7.58,3,oily,33,mild irritation,Yes
+5.54,3,dry,69,redness,Yes
+4.18,4,oily,78,mild irritation,Yes
+2,4,dry,43,redness,Yes
+3.67,3,oily,20,no reaction,Yes
+2.87,4,oily,65,mild irritation,No
+2.5,2,dry,55,redness,Yes
+4.47,4,oily,47,mild irritation,Yes
+6.99,2,oily,77,mild irritation,Yes
+3.32,3,oily,34,mild irritation,No
+2.49,2,oily,45,mild irritation,No
+6.77,5,dry,56,redness,Yes
+3.15,2,dry,49,redness,Yes
+4.7,4,dry,18,irritation,Yes
+6.01,2,dry,58,redness,Yes
+7.49,5,dry,64,redness,Yes
+6.85,5,oily,46,mild irritation,Yes
+7.75,3,oily,46,mild irritation,Yes
+3.79,4,oily,28,no reaction,Yes
+3.82,3,dry,18,irritation,Yes
+0.78,3,oily,38,mild irritation,No
+3.66,2,oily,32,mild irritation,No
+5.76,2,dry,46,redness,Yes
+5.81,5,dry,25,irritation,Yes
+3.15,4,dry,54,redness,Yes
+7.77,4,oily,46,mild irritation,Yes
+7.2,5,oily,18,no reaction,Yes
+1.31,2,dry,68,redness,No
+7.64,5,oily,49,mild irritation,Yes
+2.01,3,dry,60,redness,Yes
+7.79,2,oily,72,mild irritation,Yes
+7.63,3,oily,18,no reaction,Yes
+5.01,5,oily,53,mild irritation,Yes
+2.33,5,dry,56,redness,Yes
+4.77,5,dry,70,redness,Yes
+3.76,4,dry,25,irritation,Yes
+7.73,2,dry,41,redness,Yes
+2.58,5,dry,29,irritation,No
+5.36,2,dry,78,redness,Yes
+6.22,5,oily,58,mild irritation,Yes
+2.93,2,dry,38,redness,Yes
+3.39,3,dry,23,irritation,Yes
+4.15,3,dry,33,redness,Yes
+6.4,2,oily,62,mild irritation,Yes
+0.93,3,dry,57,redness,No
+2.04,4,dry,21,irritation,No
+5.81,3,dry,26,irritation,Yes
+6.78,2,dry,56,redness,Yes
+2.9,2,dry,28,irritation,No
+5.8,4,dry,75,redness,Yes
+4.44,5,dry,60,redness,Yes
+5.82,3,oily,34,mild irritation,Yes
+4.92,2,dry,20,irritation,Yes
+7.08,5,dry,22,irritation,Yes
+3.31,4,dry,62,redness,Yes
+7.83,5,dry,45,redness,Yes
+2.77,5,oily,32,mild irritation,No
+4.61,4,oily,50,mild irritation,Yes
+7.73,3,oily,53,mild irritation,Yes
+2.18,4,oily,69,mild irritation,No
+3.17,4,dry,68,redness,Yes
+2.46,3,dry,70,redness,Yes
+7.81,2,oily,67,mild irritation,Yes
+4.35,3,dry,44,redness,Yes
+7.95,4,oily,49,mild irritation,Yes
+6.42,5,oily,20,no reaction,Yes
+3.21,2,dry,77,redness,Yes
+6.8,4,oily,42,mild irritation,Yes
+3.86,5,oily,45,mild irritation,No
+7.48,2,dry,52,redness,Yes
+6.67,5,oily,30,mild irritation,Yes
+0.93,4,dry,75,redness,No
+5.38,4,oily,31,mild irritation,Yes
+2.65,4,dry,64,redness,Yes
+3.67,5,dry,27,irritation,Yes
+1.21,3,dry,64,redness,No
+6.02,2,oily,37,mild irritation,Yes
+3.59,3,dry,67,redness,Yes
+0.78,5,dry,76,redness,No
+7.32,4,oily,28,no reaction,Yes
+1.63,5,oily,32,mild irritation,No
+5.25,3,oily,63,mild irritation,Yes
+7.29,3,dry,75,redness,Yes
+3.97,3,oily,41,mild irritation,No
+6.33,4,oily,37,mild irritation,Yes
+0.58,4,oily,33,mild irritation,No
+7.39,5,dry,50,redness,Yes
+4.91,2,oily,73,mild irritation,Yes
+1.29,3,dry,59,redness,No
+2.34,4,dry,57,redness,Yes
+2.38,4,dry,55,redness,Yes
+2.87,4,dry,79,redness,Yes
+0.88,5,dry,30,redness,No
+5.17,4,oily,74,mild irritation,Yes
+0.86,3,dry,45,redness,No
+7.62,5,oily,45,mild irritation,Yes
+7.74,4,dry,37,redness,Yes
+3.2,5,oily,44,mild irritation,No
+1.21,3,oily,50,mild irritation,No
+2.36,2,oily,68,mild irritation,No
+5.37,2,oily,34,mild irritation,Yes
+4.78,4,oily,73,mild irritation,Yes
+7.07,2,oily,37,mild irritation,Yes
+4.02,2,dry,66,redness,Yes
+1.36,5,dry,21,irritation,No
+6.21,2,dry,34,redness,Yes
+4.5,5,oily,38,mild irritation,Yes
+6.23,4,oily,59,mild irritation,Yes
+7.4,4,oily,67,mild irritation,Yes
+1.88,3,oily,21,no reaction,No
+5.14,2,dry,47,redness,Yes
+3.21,5,oily,26,no reaction,Yes
+7.1,3,dry,19,irritation,Yes
+2.71,5,dry,45,redness,Yes
+6.43,3,oily,74,mild irritation,Yes
+2.89,5,dry,37,redness,Yes
+0.74,3,dry,44,redness,No
+7.71,5,oily,31,mild irritation,Yes
+6.83,3,oily,51,mild irritation,Yes
+6.84,5,oily,77,mild irritation,Yes
+6.59,4,oily,62,mild irritation,Yes
+3.69,5,dry,59,redness,Yes
+4.68,4,oily,48,mild irritation,Yes
+0.91,5,oily,45,mild irritation,No
+3.69,4,dry,23,irritation,Yes
+5.62,2,dry,50,redness,Yes
+7.16,3,oily,37,mild irritation,Yes
+7.6,3,dry,71,redness,Yes
+5.53,2,oily,57,mild irritation,Yes
+1.29,2,dry,50,redness,No
+1.23,5,oily,18,no reaction,No
+5.96,5,dry,21,irritation,Yes
+5.41,2,dry,26,irritation,Yes
+2.23,5,dry,74,redness,Yes
+3.23,5,oily,42,mild irritation,No
+2.71,3,oily,67,mild irritation,No
+6.12,5,dry,63,redness,Yes
+7.53,5,dry,79,redness,Yes
+2.23,4,dry,64,redness,Yes
+3.96,3,oily,33,mild irritation,No
+5.27,4,oily,46,mild irritation,Yes
+4.43,3,oily,43,mild irritation,Yes
+7.51,4,oily,24,no reaction,Yes
+1.73,4,oily,48,mild irritation,No
+6.19,3,oily,23,no reaction,Yes
+5.61,3,dry,57,redness,Yes
+7.24,4,dry,65,redness,Yes
+7.61,3,oily,57,mild irritation,Yes
+3.23,2,oily,35,mild irritation,No
+4.03,4,oily,54,mild irritation,Yes
+3.74,3,dry,76,redness,Yes
+2.24,2,dry,63,redness,Yes
+3.03,4,oily,51,mild irritation,No
+6.25,5,oily,43,mild irritation,Yes
+7.72,2,oily,44,mild irritation,Yes
+0.96,2,dry,58,redness,No
+3.71,3,dry,46,redness,Yes
+3.19,4,dry,48,redness,Yes
+6.42,5,dry,38,redness,Yes
+2.16,5,oily,77,mild irritation,No
+3.09,3,oily,50,mild irritation,No
+7.6,5,dry,57,redness,Yes
+7.46,5,oily,74,mild irritation,Yes
+5.67,3,dry,27,irritation,Yes
+4.91,3,oily,31,mild irritation,Yes
+1.86,3,dry,39,redness,No
+7.95,3,dry,76,redness,Yes
+3.49,5,oily,18,no reaction,Yes
+4.36,4,dry,35,redness,Yes
+4.86,4,dry,44,redness,Yes
+6.51,2,dry,20,irritation,Yes
+1.73,5,dry,62,redness,No
+5.24,2,dry,48,redness,Yes
+3.27,4,oily,54,mild irritation,No
+4,2,dry,75,redness,Yes
+5.51,3,dry,57,redness,Yes
+4.66,2,oily,63,mild irritation,Yes
+4.22,2,dry,52,redness,Yes
+1.9,5,dry,21,irritation,No
+0.67,4,dry,75,redness,No
+5.67,4,dry,55,redness,Yes
+0.91,3,oily,33,mild irritation,No
+5.8,2,dry,28,irritation,Yes
+3.15,3,oily,48,mild irritation,No
+1.44,3,dry,59,redness,No
+7.08,5,dry,64,redness,Yes
+2.76,4,oily,23,no reaction,No
+6.6,4,oily,77,mild irritation,Yes
+2.86,5,dry,57,redness,Yes
+5.32,3,dry,58,redness,Yes
+6.59,5,dry,76,redness,Yes
+5.72,3,oily,78,mild irritation,Yes
+7.32,4,dry,28,irritation,Yes
+7.05,4,oily,49,mild irritation,Yes
+3.43,5,dry,59,redness,Yes
+6.12,5,dry,70,redness,Yes
+7.67,5,dry,60,redness,Yes
+5.31,5,oily,74,mild irritation,Yes
+5.81,3,oily,41,mild irritation,Yes
+6.8,5,dry,19,irritation,Yes
+7.25,2,oily,23,no reaction,Yes
+2.09,4,dry,58,redness,Yes
+1.02,4,dry,19,irritation,No
+4.33,4,dry,68,redness,Yes
+6.48,2,oily,68,mild irritation,Yes
+5.19,4,dry,65,redness,Yes
+1.69,3,dry,56,redness,No
+6.21,4,dry,72,redness,Yes
+5.96,3,dry,21,irritation,Yes
+1.69,4,oily,62,mild irritation,No
+5.77,2,oily,46,mild irritation,Yes
+6.39,5,dry,49,redness,Yes
+2.08,5,oily,22,no reaction,No
+2.25,2,dry,35,redness,Yes
+4.34,4,oily,49,mild irritation,Yes
+0.87,3,oily,22,no reaction,No
+0.98,4,dry,28,irritation,No
+2.43,4,oily,40,mild irritation,No
+1.33,5,oily,19,no reaction,No
+1.98,5,dry,64,redness,No
+3.53,5,dry,49,redness,Yes
+3.26,2,dry,37,redness,Yes
+2.33,3,oily,61,mild irritation,No
+5.36,5,dry,69,redness,Yes
+3.49,5,dry,77,redness,Yes
+6.1,2,dry,32,redness,Yes
+1.88,4,dry,18,irritation,No
+2.41,4,oily,63,mild irritation,No
+3.96,5,dry,31,redness,Yes
+5.62,5,dry,22,irritation,Yes
+0.56,3,oily,34,mild irritation,No
+6.38,4,dry,50,redness,Yes
+4.41,4,dry,63,redness,Yes
+5.55,3,dry,64,redness,Yes
+5.11,2,oily,55,mild irritation,Yes
+6.06,5,oily,22,no reaction,Yes
+3.89,2,dry,39,redness,Yes
+3.21,4,oily,32,mild irritation,No
+7.81,2,dry,72,redness,Yes
+5.36,2,dry,78,redness,Yes
+0.98,5,oily,79,mild irritation,No
+2.47,4,dry,65,redness,Yes
+1.66,2,oily,22,no reaction,No
+2.15,5,oily,42,mild irritation,No
+4.44,2,oily,50,mild irritation,Yes
+7.81,2,oily,75,mild irritation,Yes
+1.26,2,dry,60,redness,No
+2.08,5,oily,34,mild irritation,No
+1.17,3,dry,67,redness,No
+6.76,2,dry,56,redness,Yes
+4.99,5,oily,43,mild irritation,Yes
+6.01,3,oily,21,no reaction,Yes
+6.54,4,dry,42,redness,Yes
+1.81,3,oily,61,mild irritation,No
+2.81,4,dry,70,redness,Yes
+1.94,5,dry,49,redness,No
+2.7,2,dry,39,redness,Yes
+3.32,4,oily,28,no reaction,Yes
+1.48,2,dry,61,redness,No
+3.46,5,dry,58,redness,Yes
+6.21,2,oily,71,mild irritation,Yes
+7.09,3,dry,58,redness,Yes
+2.27,5,dry,74,redness,Yes
+6.16,4,dry,62,redness,Yes
+5.22,2,oily,26,no reaction,Yes
+5.69,4,oily,22,no reaction,Yes
+5.37,4,oily,51,mild irritation,Yes
+6.6,5,dry,31,redness,Yes
+5.02,2,dry,56,redness,Yes
+6.83,3,oily,24,no reaction,Yes
+2.43,4,dry,60,redness,Yes
+4.13,5,oily,62,mild irritation,Yes
+7.68,4,oily,58,mild irritation,Yes
+2.64,5,dry,77,redness,Yes
+5.37,3,oily,31,mild irritation,Yes
+0.71,3,dry,71,redness,No
+7.16,3,oily,58,mild irritation,Yes
+0.75,4,oily,44,mild irritation,No
+3.95,4,oily,36,mild irritation,No
+4.89,4,oily,66,mild irritation,Yes
+5.09,2,dry,36,redness,Yes
+3.93,4,oily,67,mild irritation,No
+4.9,5,oily,34,mild irritation,Yes
+5.61,2,dry,33,redness,Yes
+2.93,5,oily,48,mild irritation,No
+5.07,5,oily,50,mild irritation,Yes
+6.44,5,dry,19,irritation,Yes
+1.98,5,oily,45,mild irritation,No
+4.83,5,oily,31,mild irritation,Yes
+4,4,oily,36,mild irritation,Yes
+4.63,4,dry,76,redness,Yes
+2.86,5,dry,19,irritation,No
+5.75,2,oily,47,mild irritation,Yes
+5.79,2,oily,43,mild irritation,Yes
+1.87,2,dry,34,redness,No
+2.83,5,oily,79,mild irritation,No
+4.74,4,oily,71,mild irritation,Yes
+2.85,3,oily,37,mild irritation,No
+0.7,2,dry,44,redness,No
+6.15,4,dry,43,redness,Yes
+0.57,4,oily,44,mild irritation,No
+7.78,5,oily,41,mild irritation,Yes
+3.8,5,oily,74,mild irritation,No
+3.06,2,dry,66,redness,Yes
+0.97,4,oily,66,mild irritation,No
+2.11,2,oily,42,mild irritation,No
+3.98,3,dry,37,redness,Yes
+2.87,4,dry,20,irritation,No
+2.6,3,dry,40,redness,Yes
+7.09,5,oily,57,mild irritation,Yes
+5.25,4,oily,38,mild irritation,Yes
+2.08,2,oily,68,mild irritation,No
+4.21,3,dry,59,redness,Yes
+2.12,5,oily,67,mild irritation,No
+5.79,5,dry,54,redness,Yes
+4.11,3,oily,38,mild irritation,Yes
+7.98,4,dry,43,redness,Yes
+5.18,3,dry,45,redness,Yes
+1.95,2,oily,47,mild irritation,No
+1.4,4,oily,18,no reaction,No
+6.85,5,dry,22,irritation,Yes
+4.36,4,dry,65,redness,Yes
+1.25,4,dry,34,redness,No
+2.13,4,dry,79,redness,Yes
+3.8,4,dry,66,redness,Yes
+5.45,2,dry,79,redness,Yes
+4.44,5,oily,18,no reaction,Yes
+6.42,3,dry,79,redness,Yes
+5.13,3,oily,70,mild irritation,Yes
+1.46,4,oily,40,mild irritation,No
+5.44,3,oily,41,mild irritation,Yes
+2.63,3,dry,61,redness,Yes
+4.2,3,oily,33,mild irritation,Yes
+5.14,5,oily,25,no reaction,Yes
+4.36,3,oily,57,mild irritation,Yes
+3.7,2,dry,33,redness,Yes
+2.55,4,dry,56,redness,Yes
+0.73,5,oily,76,mild irritation,No
+4.73,5,dry,67,redness,Yes
+0.51,4,oily,24,no reaction,No
+4.23,5,oily,27,no reaction,Yes
+3.76,4,dry,78,redness,Yes
+1.3,2,oily,78,mild irritation,No
+3.47,2,dry,20,irritation,Yes
+7.58,3,oily,57,mild irritation,Yes
+7.99,4,oily,46,mild irritation,Yes
+5.16,2,dry,32,redness,Yes
+4.24,5,dry,61,redness,Yes
+4.57,4,oily,30,mild irritation,Yes
+5.51,3,oily,51,mild irritation,Yes
+1.9,3,oily,26,no reaction,No
+1.44,3,oily,33,mild irritation,No
+4.11,5,dry,28,irritation,Yes
+4.53,4,dry,27,irritation,Yes
+7.21,5,oily,49,mild irritation,Yes
+2.95,5,oily,24,no reaction,No
+5.73,4,oily,60,mild irritation,Yes
+5.06,3,dry,53,redness,Yes
+6.72,4,dry,62,redness,Yes
+1.44,4,dry,24,irritation,No
+6.64,2,oily,40,mild irritation,Yes
+7.01,3,dry,27,irritation,Yes
+7.36,4,oily,26,no reaction,Yes
+6.86,4,dry,25,irritation,Yes
+4.86,4,dry,33,redness,Yes
+1.39,5,oily,59,mild irritation,No
+7.23,3,dry,62,redness,Yes
+7.63,3,oily,67,mild irritation,Yes
+4.38,5,dry,48,redness,Yes
+3.78,2,dry,33,redness,Yes
+7.23,3,dry,34,redness,Yes
+5.87,4,dry,63,redness,Yes
+2.54,2,dry,37,redness,Yes
+3.68,5,oily,71,mild irritation,No
+3.08,5,dry,63,redness,Yes
+7.73,3,oily,40,mild irritation,Yes
+5.22,5,dry,43,redness,Yes
+2.89,3,oily,49,mild irritation,No
+0.89,2,dry,30,redness,No
+2.31,3,dry,59,redness,Yes
+1.43,2,oily,39,mild irritation,No
+4.63,4,dry,35,redness,Yes
+0.87,2,dry,74,redness,No
+3.73,3,dry,49,redness,Yes
+6.31,2,oily,61,mild irritation,Yes
+5.29,4,oily,62,mild irritation,Yes
+6.67,5,oily,39,mild irritation,Yes
+1.68,2,dry,25,irritation,No
+5.41,3,dry,39,redness,Yes
+1.55,4,oily,30,mild irritation,No
+1.84,5,oily,78,mild irritation,No
+4.14,5,dry,24,irritation,Yes
+4,3,oily,51,mild irritation,Yes
+7.73,4,oily,78,mild irritation,Yes
+3.51,3,oily,76,mild irritation,No
+5.16,2,dry,69,redness,Yes
+6,3,oily,69,mild irritation,Yes
+2.67,2,oily,46,mild irritation,No
+4.37,2,dry,37,redness,Yes
+1.91,3,oily,68,mild irritation,No
+6.69,2,oily,66,mild irritation,Yes
+6.3,2,dry,47,redness,Yes
+3.71,4,oily,41,mild irritation,No
+2.47,4,oily,64,mild irritation,No
+0.6,3,dry,52,redness,No
+6.05,3,dry,30,redness,Yes
+4.06,4,dry,32,redness,Yes
+5.73,5,oily,61,mild irritation,Yes
+0.93,2,oily,52,mild irritation,No
+3.29,2,oily,44,mild irritation,No
+1.89,3,dry,40,redness,No
+5.51,2,dry,75,redness,Yes
+7.38,2,oily,53,mild irritation,Yes
+4.93,5,dry,55,redness,Yes
+2.48,3,oily,19,no reaction,No
+5.5,2,oily,34,mild irritation,Yes
+4.97,4,dry,26,irritation,Yes
+3.71,2,oily,53,mild irritation,No
+4.39,3,dry,76,redness,Yes
+3.21,4,oily,71,mild irritation,No
+0.88,2,oily,63,mild irritation,No
+5.85,2,dry,56,redness,Yes
+7.14,4,dry,31,redness,Yes
+2.84,5,oily,48,mild irritation,No
+4.71,3,dry,40,redness,Yes
+4.79,5,dry,31,redness,Yes
+1.06,2,oily,74,mild irritation,No
+7.95,4,oily,70,mild irritation,Yes
+1.38,3,oily,25,no reaction,No
+7.39,3,dry,24,irritation,Yes
+1.55,2,dry,55,redness,No
+0.87,4,dry,62,redness,No
+2.29,3,oily,45,mild irritation,No
+5.27,2,dry,36,redness,Yes
+2.04,2,dry,75,redness,Yes
+5.63,2,oily,73,mild irritation,Yes
+3.68,2,oily,54,mild irritation,No
+2.84,5,oily,68,mild irritation,No
+0.55,4,oily,62,mild irritation,No
+5.3,4,oily,26,no reaction,Yes
+6.89,3,dry,59,redness,Yes
+1.88,3,dry,24,irritation,No
+7.87,2,dry,36,redness,Yes
+4.04,3,oily,30,mild irritation,Yes
+5.55,2,dry,30,redness,Yes
+5.76,3,oily,67,mild irritation,Yes
+5.64,5,dry,37,redness,Yes
+7.7,3,oily,26,no reaction,Yes
+7.97,3,oily,57,mild irritation,Yes
+6.28,3,dry,54,redness,Yes
+3.45,4,oily,47,mild irritation,No
+3.43,3,oily,41,mild irritation,No
+4.89,5,oily,51,mild irritation,Yes
+7.54,3,oily,29,no reaction,Yes
+0.61,5,oily,67,mild irritation,No
+5.54,3,oily,34,mild irritation,Yes
+3.71,4,dry,56,redness,Yes
+3.47,5,dry,25,irritation,Yes
+4.73,2,oily,35,mild irritation,Yes
+6.87,4,dry,18,irritation,Yes
+3.46,5,oily,79,mild irritation,No
+2.54,2,oily,69,mild irritation,No
+5.33,5,oily,57,mild irritation,Yes
+4.31,2,oily,45,mild irritation,Yes
+3.69,2,dry,61,redness,Yes
+2.02,3,dry,65,redness,Yes
+0.96,2,dry,72,redness,No
+5.13,2,oily,24,no reaction,Yes
+3.88,3,oily,18,no reaction,Yes
+4.08,5,oily,60,mild irritation,Yes
+7.63,2,oily,35,mild irritation,Yes
+1.21,5,dry,61,redness,No
+2.81,4,oily,60,mild irritation,No
+7.75,5,oily,56,mild irritation,Yes
+6.55,2,oily,74,mild irritation,Yes
+6.02,5,oily,49,mild irritation,Yes
+7.96,4,oily,50,mild irritation,Yes
+3.92,3,dry,26,irritation,Yes
+0.71,2,oily,56,mild irritation,No
+4.86,4,oily,65,mild irritation,Yes
+1.81,2,dry,65,redness,No
+5.89,2,dry,70,redness,Yes
+4.83,5,oily,63,mild irritation,Yes
+5.12,3,dry,55,redness,Yes
+6.62,2,oily,79,mild irritation,Yes
+5.66,5,oily,39,mild irritation,Yes
+1.54,3,oily,73,mild irritation,No
+7.63,5,dry,78,redness,Yes
+3.05,5,dry,58,redness,Yes
+5.45,5,oily,68,mild irritation,Yes
+0.63,4,oily,71,mild irritation,No
+6.75,5,oily,20,no reaction,Yes
+7.17,5,dry,32,redness,Yes
+5.56,5,oily,46,mild irritation,Yes
+1.25,5,oily,68,mild irritation,No
+0.97,2,oily,22,no reaction,No
+2.26,2,oily,19,no reaction,No
+1.6,5,oily,35,mild irritation,No
+0.7,2,dry,54,redness,No
+6.03,4,dry,27,irritation,Yes
+4.54,3,dry,34,redness,Yes
+0.92,2,dry,19,irritation,No
+1.52,4,oily,41,mild irritation,No

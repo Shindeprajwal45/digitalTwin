@@ -1,0 +1,6 @@
+1. python -m pip install fastapi
+2. pip install uvicorn
+3. to run the file: python -m uvicorn main:app --reload
+(to test the api, hit: 127.0.0.0:8000/docs)
+
+(for range constraints, use "Path", learn from tutorial of freeCodeCamp)
